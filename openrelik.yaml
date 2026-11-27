@@ -1,0 +1,12 @@
+# Showcase this worker on https://openrelik.org/marketplace
+publish: true
+
+# Worker Metadata. This section is required.
+display_name: mac_apt
+description: Run mac_apt on macOS disk images (DMG, E01, raw, VMDK, AFF4, sparseimage) and UAC, Velociraptor or AXIOM collections; SQLite, CSV per artifact, exported files, and a timeline for Timesketch or Elasticsearch.
+
+# Optional: Third-Party Tools Used by the Worker.
+tools:
+  - display_name: mac_apt
+    description: macOS (and iOS) Artifact Parsing Tool.
+    url: https://github.com/ydkhatri/mac_apt
